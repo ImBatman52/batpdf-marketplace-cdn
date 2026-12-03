@@ -1,0 +1,1359 @@
+{
+  "schemaVersion": 1,
+  "name": "BatPDF 官方插件市场",
+  "generatedAt": "2026-12-03T11:44:09.976Z",
+  "plugins": [
+    {
+      "id": "ext.themes-reading",
+      "name": "纸张与护眼阅读皮肤包",
+      "version": "1.0.0",
+      "author": "阅读皮肤",
+      "category": "theme",
+      "summary": "提供羊皮纸暖光、水墨护眼绿、深夜反色阅读、宣纸柔雾与琥珀夜读5套阅读配色皮肤。",
+      "capabilities": [
+        "羊皮纸与宣纸护眼主题",
+        "水墨绿阅读皮肤",
+        "深夜反色与琥珀夜读模式"
+      ],
+      "inject": [
+        "slots"
+      ],
+      "entry": "plugins/ext.themes-reading/index.37c6548262f9.mjs",
+      "sizeBytes": 6198,
+      "sha256": "37c6548262f964ac0d3795fde7bab16dd35917c7a660f7a70f9f8da7381076f5"
+    },
+    {
+      "id": "ext.themes-studio",
+      "name": "现代工作室皮肤包",
+      "version": "1.0.0",
+      "author": "工作台皮肤",
+      "category": "theme",
+      "summary": "提供北欧冰川蓝、暮色青黛、画廊纯白极简、松烟墨韵与学院藏书阁5套桌面主题。",
+      "capabilities": [
+        "北欧冰川蓝与画廊极简",
+        "松烟墨韵编辑配色",
+        "暮色青黛与学院藏书阁暗色"
+      ],
+      "inject": [
+        "slots"
+      ],
+      "entry": "plugins/ext.themes-studio/index.a8e9996623cd.mjs",
+      "sizeBytes": 5923,
+      "sha256": "a8e9996623cd80ab4473dbcf45b6da47b5669d8558048e96ddbf6d260d79c5b6"
+    },
+    {
+      "id": "ext.pdf-notes",
+      "name": "文档批注",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "在页面添加可拖拽定位的批注图钉与划词引用批注，支持快捷标签、检索跳转与Markdown导出。",
+      "capabilities": [
+        "可拖拽批注图钉与快捷标签",
+        "划词引用批注",
+        "侧栏检索与Markdown导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "annotations",
+        "commands",
+        "host"
+      ],
+      "entry": "plugins/ext.pdf-notes/index.a10207691939.mjs",
+      "sizeBytes": 21270,
+      "sha256": "a10207691939b21e93ad16dd4d5196decd9a1579c98c3c5141d490fde7b1ef30"
+    },
+    {
+      "id": "ext.view-modes",
+      "name": "阅读视图与旋转控制",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "提供单双页切换、左右旋转90度、三档自动滚屏、横向阅读标尺以及全屏专注阅读控制。",
+      "capabilities": [
+        "单双页视图与左右旋转90度",
+        "三档变速自动滚屏",
+        "横向阅读标尺与全屏切换"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "commands"
+      ],
+      "entry": "plugins/ext.view-modes/index.d69c56c521da.mjs",
+      "sizeBytes": 10281,
+      "sha256": "d69c56c521daf53243ed5de23c67ddfa691dd72db43c9ff6520373e0eef7729a"
+    },
+    {
+      "id": "ext.word-count",
+      "name": "精准字数统计",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "结合版面分栏与断词还原精确统计中英混排PDF字数、字符数、段落与逐页明细，支持排除页眉页脚与划选统计。",
+      "capabilities": [
+        "中英数字混合精准统计",
+        "过滤页眉页脚与角标水印",
+        "划选即时计数与CSV导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "commands",
+        "host"
+      ],
+      "entry": "plugins/ext.word-count/index.63798af4e90f.mjs",
+      "sizeBytes": 20559,
+      "sha256": "63798af4e90f1650e22874babd668706d2e0122bef9635e930667486e796b3b9"
+    },
+    {
+      "id": "ext.pdf-editor",
+      "name": "PDF内容直接编辑",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "直接在PDF页面上点击修改、新增、移动和删除文字，同时支持图片与矢量图表的拖拽定位、缩放、裁剪与批量导出。",
+      "capabilities": [
+        "页面文字直接改写排版与删除",
+        "图片图表拖拽缩放裁剪替换与插入",
+        "框选矢量图表与全书图片批量导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "commands"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.pdf-editor/index.a9a2594eb1ad.mjs",
+      "sizeBytes": 60121,
+      "sha256": "a9a2594eb1ade3e6c539afb6855757cffbacb23346f408d3bf69ecfcd65083cc"
+    },
+    {
+      "id": "ext.citation-bibtex",
+      "name": "学术引文与BibTeX生成",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "自动识别PDF标题、作者、年份、卷期与DOI，一键生成BibTeX、GB/T 7714、APA、MLA与RIS引文格式并导出文件。",
+      "capabilities": [
+        "自动识别标题作者与DOI并联网校验",
+        "五种主流引文格式实时切换",
+        "一键复制与导出bib引文文件"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "ai"
+      ],
+      "requirements": [
+        "需联网查询 Crossref / arXiv"
+      ],
+      "entry": "plugins/ext.citation-bibtex/index.19824dde586d.mjs",
+      "sizeBytes": 17153,
+      "sha256": "19824dde586d9c6c6a1b1be73949dcaa8b5746d9fb32b7bccdfc0d9299d530c6"
+    },
+    {
+      "id": "ext.focus-pomodoro",
+      "name": "专注阅读计时器",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "在扩展工具栏提供15分钟、25分钟与45分钟三档专注倒计时，并自动记录当前文档本次会话已读页数。",
+      "capabilities": [
+        "三档专注倒计时开关",
+        "暂停重置控制",
+        "本次会话已读页数实时累计"
+      ],
+      "inject": [
+        "document",
+        "slots"
+      ],
+      "entry": "plugins/ext.focus-pomodoro/index.d72f8ab45f99.mjs",
+      "sizeBytes": 4266,
+      "sha256": "d72f8ab45f9978b7561159c0865f0385da6f157d08b058dc0d1ba8b78d65938c"
+    },
+    {
+      "id": "ext.page-organizer",
+      "name": "页面编排工作台",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "支持缩略图拖拽重排、奇偶反选、批量旋转复制删除、插入空白页及合并外部PDF页面。",
+      "capabilities": [
+        "拖拽重排与单页批量处理",
+        "奇偶反选与页面复制",
+        "提取所选页与插入外部PDF"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "entry": "plugins/ext.page-organizer/index.92a487ff7b1e.mjs",
+      "sizeBytes": 25274,
+      "sha256": "92a487ff7b1e3244a7809d17830c5e379fabb8859df7eca583554515b18b4077"
+    },
+    {
+      "id": "ext.page-resize",
+      "name": "页面尺寸重设与页码样式",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "支持将全部或指定PDF页面重设为标准纸张规格或自定义毫米尺寸，并可从任意页起设置数字或罗马逻辑页码。",
+      "capabilities": [
+        "全书或选定页重设标准纸张尺寸",
+        "支持等比缩放或居中留白保持原比例",
+        "缩略图右键快捷设置数字与罗马逻辑页码"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "commands"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.page-resize/index.d18d4b6ac5a0.mjs",
+      "sizeBytes": 27352,
+      "sha256": "d18d4b6ac5a0910b43743635e3fe9ef15dee443d3a192ddc020d221609123aba"
+    },
+    {
+      "id": "ext.stamp-signature",
+      "name": "印章与手写签名",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "创建并本地复用手写签名、透明图片签名、预设印章与自定义文字章，支持旋转角度与透明度调节。",
+      "capabilities": [
+        "手写画板与本地签名库复用",
+        "自定义文字章与预设印章",
+        "旋转透明度调节与落章写入"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "entry": "plugins/ext.stamp-signature/index.889d4fa71e8f.mjs",
+      "sizeBytes": 38544,
+      "sha256": "889d4fa71e8f1f080dfcdf905d6278cd5a09246bf9f6e72317edfa2366d4a15b"
+    },
+    {
+      "id": "ext.freehand-redact",
+      "name": "自由画笔与敏感涂黑",
+      "version": "1.1.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "提供8色与调色盘自由画笔、宽幅荧光笔、矩形框、文本框与划词涂黑功能，支持Cmd/Ctrl+Z全局撤销并写入保存。",
+      "capabilities": [
+        "8色与调色盘画笔及矩形框",
+        "Cmd/Ctrl+Z全局撤销重做",
+        "划词与框选永久涂黑导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "commands",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.freehand-redact/index.5516719c75d8.mjs",
+      "sizeBytes": 43069,
+      "sha256": "5516719c75d882d69e34cc0c37ffb738eedb3c5161508031a431320d8846618b"
+    },
+    {
+      "id": "ext.merge-split",
+      "name": "合并拆分PDF",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "支持多文件拖拽排序与页码范围挑选合并，以及按目录章节、页码范围或固定间隔拆分PDF。",
+      "capabilities": [
+        "拖拽排序与按页合并PDF",
+        "按目录章节自动拆分",
+        "页码范围与固定间隔拆分"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "entry": "plugins/ext.merge-split/index.ed3ddaf82623.mjs",
+      "sizeBytes": 27735,
+      "sha256": "ed3ddaf8262340163a204da6cc3472f1dbb527a3ee366c4e68010f4d555db077"
+    },
+    {
+      "id": "ext.compress-optimize",
+      "name": "体积压缩优化",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "调用本地Ghostscript按三档质量压缩PDF，支持黑白灰度转换、清理冗余元数据与压缩率对比。",
+      "capabilities": [
+        "三档压缩与黑白灰度转换",
+        "冗余元数据清理与对象流压缩",
+        "体积对比条与直接应用导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Ghostscript"
+      ],
+      "requiredDeps": [
+        "ghostscript"
+      ],
+      "entry": "plugins/ext.compress-optimize/index.2f5ad10d2357.mjs",
+      "sizeBytes": 13155,
+      "sha256": "2f5ad10d23573a399a527db2263c8261d8886fc749bb5b2e05ed9246f270e927"
+    },
+    {
+      "id": "ext.watermark-pagenum",
+      "name": "水印与页码编排",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "提供实时画布预览，支持单枚与密集平铺水印、6种页码定位与奇偶页对称编排，可应用或另存。",
+      "capabilities": [
+        "实时缩略预览与密集平铺水印",
+        "6种定位与奇偶对称页码",
+        "自定义页码范围与另存导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "entry": "plugins/ext.watermark-pagenum/index.9eb6019680e1.mjs",
+      "sizeBytes": 26997,
+      "sha256": "9eb6019680e1dc95a1c7f4e93197a460c2f8fa191b1a1cb77810a59f99abb0ce"
+    },
+    {
+      "id": "ext.security-password",
+      "name": "密码加密与解锁",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "支持256位AES双密码加密与打印复制权限控制、随机强密码生成、密码解锁以及元数据查看清理。",
+      "capabilities": [
+        "256位AES加密与权限限制",
+        "随机强密码与输入密码解锁",
+        "PDF元数据查看编辑与一键清理"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.security-password/index.ffd39409597a.mjs",
+      "sizeBytes": 27729,
+      "sha256": "ffd39409597ace2688561f6f52ea45843c857491ebd6bfefeb19bc2644d6fa6c"
+    },
+    {
+      "id": "ext.convert-ocr",
+      "name": "格式转换与OCR识别",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "支持多图按版式留白合成PDF、高清PNG与Word导出，以及6语种Tesseract连续批处理和AI视觉OCR。",
+      "capabilities": [
+        "多图排版与高DPI导出PNG",
+        "PDF转Word与Markdown",
+        "连续范围Tesseract与AI视觉OCR"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "ai",
+        "annotations"
+      ],
+      "requirements": [
+        "需要本机 Tesseract OCR",
+        "需要本机 Pandoc 与 pdftotext",
+        "需要配置本程序基座AI"
+      ],
+      "requiredDeps": [
+        "tesseract",
+        "pandoc",
+        "poppler",
+        "base-ai"
+      ],
+      "entry": "plugins/ext.convert-ocr/index.3fe802131caa.mjs",
+      "sizeBytes": 38675,
+      "sha256": "3fe802131caa379c1370eea4c285606dac27599289402fe2207da40232215a17"
+    },
+    {
+      "id": "ext.scan-enhancer",
+      "name": "扫描件清晰增强与高精度OCR",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "对灰暗模糊扫描版书籍进行背景漂白、字体锐化与灰度重排，并在macOS上结合Apple Vision按行级基线重建高精度可搜索文本层，支持多书批量处理。",
+      "capabilities": [
+        "局部背景漂白与字体锐化",
+        "Apple Vision行级高精度OCR（仅限macOS，Windows支持图像增强）",
+        "彩页封面保护与多书批量队列"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "commands"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+",
+        "仅限 macOS Apple Vision（Windows 可用图像增强）"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.scan-enhancer/index.7e42851855e5.mjs",
+      "sizeBytes": 37629,
+      "sha256": "7e42851855e52067cb28cb68bab4cd3d7bb8442c0899d61e66a8111b14d21a05"
+    },
+    {
+      "id": "ext.look-scanned",
+      "name": "仿纸质扫描件生成",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "将电子版或已签章PDF渲染为带真实纸面微倾斜、颗粒噪点与扫描边缘阴影的纯图像扫描件PDF。",
+      "capabilities": [
+        "四种一键纸张扫描风格与实时预览",
+        "倾斜度、噪点、柔化与对比度微调",
+        "纯图像输出不可选中文字并支持指定页码"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "originNote": "该功能参考开源项目 lookscanned.io 的纯客户端纸质扫描件视觉模拟思路，结合本地图像处理管线实现为原生桌面插件。",
+      "originUrl": "https://github.com/rwv/lookscanned.io",
+      "entry": "plugins/ext.look-scanned/index.9bff4974d499.mjs",
+      "sizeBytes": 15250,
+      "sha256": "9bff4974d499c14aa2c5f7889788d978a8f460a3c464f9113ae23e144e71c9b0"
+    },
+    {
+      "id": "ext.ai-copilot",
+      "name": "AI文档研读助手",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "updf-ai",
+      "summary": "提供划词问AI、全文总结、本页精读、识图解页、要点提炼与结构导图，并支持回复页码跳转与导出。",
+      "capabilities": [
+        "支持全文、当前页与页码范围提问",
+        "可交互内容结构导图与节点追问",
+        "扫描页自动识图与研读记录导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "annotations",
+        "ai",
+        "host"
+      ],
+      "requirements": [
+        "需要配置本程序基座AI"
+      ],
+      "requiredDeps": [
+        "base-ai"
+      ],
+      "entry": "plugins/ext.ai-copilot/index.e2288295fa3e.mjs",
+      "sizeBytes": 78050,
+      "sha256": "e2288295fa3e9ad84466db1c8e1a49eb8013a35d95c3b8afa7f4831b8e084f34"
+    },
+    {
+      "id": "ext.ai-translate",
+      "name": "AI划词与整页翻译",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "updf-ai",
+      "summary": "支持8语种与三种译文风格，提供双语对照、可编辑原文翻译、术语解释、识图译页与历史记录导出。",
+      "capabilities": [
+        "8语种与三种译文风格切换",
+        "划词术语解释与整页识图翻译",
+        "本篇翻译历史记录与Markdown导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "annotations",
+        "ai",
+        "host"
+      ],
+      "requirements": [
+        "需要配置本程序基座AI"
+      ],
+      "requiredDeps": [
+        "base-ai"
+      ],
+      "entry": "plugins/ext.ai-translate/index.765564f4b6c9.mjs",
+      "sizeBytes": 45708,
+      "sha256": "765564f4b6c986d072c95371bb49f8f45b8fd3b58b6382b06d489b79b36d9287"
+    },
+    {
+      "id": "ext.new-document",
+      "name": "新建文档与笔记纸模板",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "快速创建纯白空白文档、横线信笺、方格纸、点阵纸、康奈尔笔记页与双栏排版草稿纸，并可直接追加到当前文档末尾。",
+      "capabilities": [
+        "纯白空白文档一键创建",
+        "横线方格点阵康奈尔纸模板",
+        "支持新建标签页或追加到当前PDF"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "entry": "plugins/ext.new-document/index.85749486c513.mjs",
+      "sizeBytes": 10504,
+      "sha256": "85749486c51305327e84652f9c143c59de138fc35ce9b8934853656bd18fe3c6"
+    },
+    {
+      "id": "ext.pdf-agent",
+      "name": "PDF自然语言智能体",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "updf-ai",
+      "summary": "借助本程序基座AI解析自然语言指令，自动匹配并调用已安装的PDF扩展分步执行，例如切白边、生成书签等，按标签页保存会话且每步改动均可撤销。",
+      "capabilities": [
+        "自然语言驱动16项PDF工具动作",
+        "离线直接指令执行与多步规划",
+        "划词直达智能体与一键撤销"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "annotations",
+        "commands",
+        "host",
+        "ai",
+        "plugins"
+      ],
+      "requirements": [
+        "需要配置本程序基座AI",
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "base-ai",
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.pdf-agent/index.98e83646ddb8.mjs",
+      "sizeBytes": 49564,
+      "sha256": "98e83646ddb8b43592665db00d9b2705f56d217d5f2d21aaee0bc0dadb842cf5"
+    },
+    {
+      "id": "ext.babeldoc-translate",
+      "name": "双语对照译排",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "updf-ai",
+      "summary": "翻译PDF文档时保留原始多栏排版、公式与图表位置，支持左右并排、逐页交替与纯译文PDF一键生成。",
+      "capabilities": [
+        "保留公式表格与多栏版面结构",
+        "并排、交替与纯译文三种输出版式",
+        "内置推理内容清洗与多协议兼容"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "ai"
+      ],
+      "requirements": [
+        "需要配置本程序基座AI",
+        "需要本机 uv 引擎",
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "base-ai",
+        "uv",
+        "python-pdf"
+      ],
+      "originNote": "该插件基于开源项目 funstory-ai/BabelDOC 接入版面解析与双语重排引擎，并搭配内置本地版面对照回退管线。",
+      "originUrl": "https://github.com/funstory-ai/BabelDOC",
+      "entry": "plugins/ext.babeldoc-translate/index.8e0702a16593.mjs",
+      "sizeBytes": 17293,
+      "sha256": "8e0702a1659307528cc399befc61caf6a555cb83fd3d5b3d97b9dd231448c249"
+    },
+    {
+      "id": "ext.pdf-renamer",
+      "name": "文献自动重命名",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "自动识别论文前两页DOI与arXiv编号并查询Crossref题录，按作者年份标题规则重命名单篇或整批PDF。",
+      "capabilities": [
+        "自动提取DOI与arXiv在线校验题录",
+        "当前打开文献原地磁盘重命名",
+        "批量解析多篇PDF内容统一命名"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "ai"
+      ],
+      "requirements": [
+        "需联网查询 Crossref / arXiv"
+      ],
+      "originNote": "该插件的工作流与题录命名规范参考开源项目 MicheleCotrufo/pdf-renamer 改编实现。",
+      "originUrl": "https://github.com/MicheleCotrufo/pdf-renamer",
+      "entry": "plugins/ext.pdf-renamer/index.e40048952926.mjs",
+      "sizeBytes": 20352,
+      "sha256": "e40048952926ed95a7222a9c53113e8c7e848e118dda8af9f2f77aebdb0011e6"
+    },
+    {
+      "id": "ext.pdf-crop-margins",
+      "name": "智能裁切白边",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "扫描非白像素正文边缘并自动跳过孤立边角页码，提供红线预览，一键裁去多余白边放大阅读面积。",
+      "capabilities": [
+        "红线预览白边裁剪边界与省空间比例",
+        "支持全书统一、单页或指定页码裁切",
+        "支持Cmd/Ctrl+Z即时撤销或另存副本"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "originNote": "该插件的白边边缘检测与孤立页码剔除逻辑参考开源项目 pdfCropMargins 实现。",
+      "originUrl": "https://github.com/abarker/pdfCropMargins",
+      "entry": "plugins/ext.pdf-crop-margins/index.33d03819b3ff.mjs",
+      "sizeBytes": 13023,
+      "sha256": "33d03819b3ff7cb7da05c4aaeef3d5ae0b1515ec43c714c4bad1a20d202bbfca"
+    },
+    {
+      "id": "ext.pdf-toc-markdown",
+      "name": "目录生成与文档对比",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "按正文字号层级重建大纲书签并写回PDF，支持AI校对目录层级、提取Markdown文档以及逐页对比两版PDF文字差异。",
+      "capabilities": [
+        "字号层级自动生成与AI润色书签目录",
+        "按全书或页码范围提取干净Markdown",
+        "双版本PDF逐页差异高亮对比"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "ai"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "originNote": "该插件的字号层级目录重建、Markdown提取与双版本文本比对功能综合参考了 pdf.tocgen、PyMuPDF4LLM 与 pdf-diff 开源项目。",
+      "originUrl": "https://github.com/Krasjet/pdf.tocgen",
+      "entry": "plugins/ext.pdf-toc-markdown/index.b93bf62b567a.mjs",
+      "sizeBytes": 19693,
+      "sha256": "b93bf62b567a0f4c96d5809ea665210b1f509e1aaf8f5afb71170c0dee968fdf"
+    },
+    {
+      "id": "ext.zotero-sync",
+      "name": "Zotero 7文献与批注联动",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "连接Zotero 7本地端口自动匹配当前PDF文献题录、标签与笔记，支持双向读写标准PDF批注并导出Markdown读书笔记。",
+      "capabilities": [
+        "自动识别DOI与标题匹配Zotero 7条目",
+        "展示作者刊物标签分类与父条目笔记",
+        "双向读写标准PDF注释层并导出读书笔记"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "annotations",
+        "host"
+      ],
+      "requirements": [
+        "需本机运行 Zotero 7"
+      ],
+      "entry": "plugins/ext.zotero-sync/index.9447e83608b3.mjs",
+      "sizeBytes": 20982,
+      "sha256": "9447e83608b3335f47972dfd61c4e742b27e320b11d389b96fcbd358e4639f19"
+    },
+    {
+      "id": "ext.dual-compare-sync",
+      "name": "双文档并排同步对照",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "在当前窗口右侧开启第二阅读窗格对照已打开标签或外部PDF，支持同步翻页滚动锁定、页码偏移与本页文本差异速览。",
+      "capabilities": [
+        "同窗口左右分栏对照任意标签或外部PDF",
+        "同步翻页与滚动锁定支持双语页码偏移",
+        "本页正文增删差异速览与独立缩放切换"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "commands"
+      ],
+      "entry": "plugins/ext.dual-compare-sync/index.a209580cbdfa.mjs",
+      "sizeBytes": 30862,
+      "sha256": "a209580cbdfa5d50b8c845d6ef64a7dc20f1eec5e2294416dcba3622ad513306"
+    },
+    {
+      "id": "ext.obsidian-excerpts",
+      "name": "Obsidian回链摘录导出",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "将划词选中文本或全篇批注转换为附带batpdf页码深度回链的Obsidian笔记，提供3套模板并支持一键唤起或写入仓库。",
+      "capabilities": [
+        "划词菜单一键摘录回链并生成深度定位链接",
+        "标准精读、康奈尔与精简行内3套模板",
+        "一键复制、唤起Obsidian新建或保存至仓库目录"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "annotations",
+        "host"
+      ],
+      "entry": "plugins/ext.obsidian-excerpts/index.a1dcebfb88f5.mjs",
+      "sizeBytes": 15171,
+      "sha256": "a1dcebfb88f5fc5ef6cbb61b5468c3bb06b28ced85ffcad53ff7a73bb4392744"
+    },
+    {
+      "id": "ext.table-extractor",
+      "name": "表格结构化提取导出",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "自动识别当前页、指定页码或全书中的结构化表格，支持单元格在线编辑与跨页续表合并，一键导出Excel、CSV与Markdown。",
+      "capabilities": [
+        "按当前页、页码范围或全书识别结构化表格",
+        "交互式预览支持单元格修改与合并跨页续表",
+        "导出xlsx表格、UTF8带BOM兼容CSV与Markdown"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.table-extractor/index.20ed4988d9ba.mjs",
+      "sizeBytes": 16763,
+      "sha256": "20ed4988d9bad8b7beee5b247bd87ad51e49ba055a151b230d8e94661136bc3e"
+    },
+    {
+      "id": "ext.watermark-remover",
+      "name": "水印一键识别与清除",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "自动识别页边下载印记、跨页重复页眉页脚与斜向文字水印，按正文重叠情况无损剥离或自动贴合纸张底色清除。",
+      "capabilities": [
+        "自动识别下载来源印记与斜向文字水印",
+        "保留重叠正文图文仅剥离水印图层",
+        "支持关键词匹配与框选区域跨页批量清除"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.watermark-remover/index.a00ee044b8d9.mjs",
+      "sizeBytes": 25361,
+      "sha256": "a00ee044b8d9a01e97d3d8cda212408c323556015adb32497c51c33b8e3d5418"
+    },
+    {
+      "id": "ext.smart-eraser",
+      "name": "内容擦除与查找隐藏",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "提供纸张底色智能擦除与永久黑色隐藏双模式，支持划词、框选与全书正则查找匹配后批量彻底清除底层图文。",
+      "capabilities": [
+        "空白擦除自动采样并贴合纸张底色",
+        "全文检索与邮箱手机IP网址一键查找标记",
+        "彻底清除底层文字图像并支持Cmd/Ctrl+Z撤销"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "commands",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.smart-eraser/index.d41e3ef79fdb.mjs",
+      "sizeBytes": 35692,
+      "sha256": "d41e3ef79fdb2074bdec29f1f638dc9017e7821254e5ff52c3b4f4fbe3f61a37"
+    },
+    {
+      "id": "ext.presentation-read-aloud",
+      "name": "幻灯片演示与语音朗读",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "提供深色全屏幻灯片演示、红点激光笔光标与定时轮播翻页，同时支持调用系统离线语音朗读当前页或选中文字。",
+      "capabilities": [
+        "全屏幻灯片演示与键盘快捷翻页",
+        "红点激光笔与多档定时自动轮播",
+        "系统离线语音朗读与读完自动翻页"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "entry": "plugins/ext.presentation-read-aloud/index.60909a8b8b17.mjs",
+      "sizeBytes": 35054,
+      "sha256": "60909a8b8b17b8f246b9c41887c8f1cbe47c72faf5165ab1370a412200cf1a8b"
+    },
+    {
+      "id": "ext.page-impose-split",
+      "name": "智能拼版、分割与逆序",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "支持将多页按多合一或小册子方式拼版输出，并提供跨页扫描书拆分、多页无缝拼接与页面逆序重排。",
+      "capabilities": [
+        "多合一与小册子双面拼版排印",
+        "跨页扫描一分为二与2×2四分格拆页",
+        "多页纵横无缝拼接与一键页面逆序"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.page-impose-split/index.f1997f5cf703.mjs",
+      "sizeBytes": 20123,
+      "sha256": "f1997f5cf703c27aa518cca584c2d48703a1053039ccd76202ebc5894763b602"
+    },
+    {
+      "id": "ext.header-footer-bg",
+      "name": "页眉页脚、背景与超链接",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "支持6格页眉页脚排版与动态页码日期变量插入、纯色与图片纸底背景铺排，以及文档超链接浏览与增删管理。",
+      "capabilities": [
+        "6格页眉页脚与页码日期动态变量",
+        "纯色护眼纸底与本地图片背景设置",
+        "全书超链接查看、框选新增与删除"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.header-footer-bg/index.5bf5702dd8da.mjs",
+      "sizeBytes": 42989,
+      "sha256": "5bf5702dd8da08a18cf85fa65904564879c352d8d7680f8c48c7cfa2586427b2"
+    },
+    {
+      "id": "ext.find-replace-sanitize",
+      "name": "查找替换、定稿与清理隐藏数据",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "支持先预览匹配上下文再原位替换PDF文字，提供批注表单平坦化定稿与元数据脚本附件脱敏清理。",
+      "capabilities": [
+        "预览匹配位置与PDF原位文字替换",
+        "批注表单平坦化与高清不可修改定稿",
+        "清理文档元数据、隐藏脚本与内嵌附件"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.find-replace-sanitize/index.2cc5e91f675a.mjs",
+      "sizeBytes": 27009,
+      "sha256": "2cc5e91f675add93607e8c52ba32482a72461104aefbf3aee82f00bebfce2fea"
+    },
+    {
+      "id": "ext.form-filler",
+      "name": "PDF表单填写与高亮",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "自动检测文档中的AcroForm交互式表单域并在页面上蓝色高亮显示，支持逐项填写写回与定稿平坦化。",
+      "capabilities": [
+        "页面蓝色高亮显示交互式表单域",
+        "支持文本、勾选与下拉表单项填写",
+        "写回当前文档或一键定稿平坦化"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.form-filler/index.e3f42ca3e090.mjs",
+      "sizeBytes": 24523,
+      "sha256": "e3f42ca3e0909f08f7f05f9e4b606b6eb1517b005e8f8badf6ff5e9066439491"
+    },
+    {
+      "id": "ext.measure-attachments",
+      "name": "标尺测量与PDF附件管理",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "在PDF页面按真实纸张物理尺寸与图纸比例离线测量距离、折线周长和多边形面积，并查看、提取、嵌入或删除PDF内嵌附件。",
+      "capabilities": [
+        "两点距离、折线周长与多边形面积离线测量",
+        "支持mm、cm、inch、pt单位与自定义图纸比例",
+        "查看提取、本地嵌入与删除PDF内嵌附件"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.measure-attachments/index.dd60c19e8b08.mjs",
+      "sizeBytes": 37122,
+      "sha256": "dd60c19e8b08f9ccc097e3792e4340fa382b89ba1a75d7cc5c321058a040aaaf"
+    },
+    {
+      "id": "ext.capture-extract-pptx",
+      "name": "区域截图取字、提图与转PPT",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "框选PDF任意区域复制高清截图或调用本程序基座AI识别文字，并支持批量打包提取全部原图及导出PPTX演示文稿与TXT纯文本。",
+      "capabilities": [
+        "页面拖拽框选高清截图、保存PNG与基座AI取字",
+        "批量提取文档全部内嵌原图打包ZIP下载",
+        "PDF转为带演讲者备注的PPTX演示文稿与TXT纯文本"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "ai"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+",
+        "需要配置本程序基座AI"
+      ],
+      "requiredDeps": [
+        "python-pdf",
+        "base-ai"
+      ],
+      "entry": "plugins/ext.capture-extract-pptx/index.971551dbb483.mjs",
+      "sizeBytes": 38496,
+      "sha256": "971551dbb48397ca6e06eac6e921fcf7fac324ee86d142962576b776499be8b0"
+    },
+    {
+      "id": "ext.dehandwrite-moire",
+      "name": "去手写字与去拍屏摩尔纹",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "清除试卷讲义中的红蓝彩色及浅灰铅笔手写笔迹，或滤除手机翻拍屏幕产生的摩尔纹，提供前后对比预览并支持撤销。",
+      "capabilities": [
+        "蓝红笔迹、全彩手写与铅笔浅痕三种清除模式",
+        "拍屏摩尔纹滤除与清晰度强度滑块微调",
+        "弹窗左右前后对比预览并支持单页、范围或全书应用"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.dehandwrite-moire/index.6eba4965f93a.mjs",
+      "sizeBytes": 17376,
+      "sha256": "6eba4965f93a1506db6471495d8b8582d88be892d6ef6c0faef54b14fc1dca4f"
+    },
+    {
+      "id": "ext.invoice-kit",
+      "name": "发票归档汇总与A4拼版打印",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "批量导入多张电子发票PDF解析号码、日期、销售方与价税合计并导出Excel或CSV台账，同时支持A4二合一或四合一报销拼版打印。",
+      "capabilities": [
+        "支持欢迎主页直接批量选择最多60张电子发票",
+        "交互式核对报销汇总表并一键导出Excel与CSV",
+        "A4一页2张或4张带裁剪线拼版并在新标签页直接打印"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "entry": "plugins/ext.invoice-kit/index.3ea84301c9b8.mjs",
+      "sizeBytes": 26833,
+      "sha256": "3ea84301c9b8308f3c5091588873e4b57cc390cbf2964a434f6ccc1c031669ec"
+    },
+    {
+      "id": "ext.contract-mindmap-ai",
+      "name": "合同审核助手与AI思维导图生图",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "updf-ai",
+      "summary": "基于本程序基座AI逐页审核合同条款并分级标注风险与页码跳转，同时将长文档提炼为可缩放交互的矢量思维导图并导出高清PNG与SVG。",
+      "capabilities": [
+        "合同风险按高中低分级提示并点击页码回跳原文",
+        "一键导出结构化Markdown合同审核报告",
+        "横向矢量思维导图在线缩放并导出高清PNG与SVG"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "ai",
+        "host"
+      ],
+      "requirements": [
+        "需要配置本程序基座AI"
+      ],
+      "requiredDeps": [
+        "base-ai"
+      ],
+      "entry": "plugins/ext.contract-mindmap-ai/index.9fe6c54fd5a7.mjs",
+      "sizeBytes": 45393,
+      "sha256": "9fe6c54fd5a7293193d087412d6a4622757c5104239dae45556401c183fcffad"
+    },
+    {
+      "id": "ext.hover-portal",
+      "name": "悬停预览与跨页传送门",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "悬停内部链接或按Alt点击图表公式与引文编号即可离线弹出高清预览浮窗，支持将任意页面钉入右侧传送门分栏并按文档保存M1至M6位置标记。",
+      "capabilities": [
+        "内部链接与图表公式引文悬停高清预览",
+        "右侧跨页传送门独立缩放与一键返回",
+        "M1至M6文档位置标记与Alt快捷键跳转"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "commands",
+        "host"
+      ],
+      "originNote": "该插件的悬停预览浮窗、跨页传送门分栏与阅读位置标记参考开源项目 ahrm/sioyek 与 MuiseDestiny/zotero-reference 实现。",
+      "originUrl": "https://github.com/ahrm/sioyek",
+      "entry": "plugins/ext.hover-portal/index.116625dc6a19.mjs",
+      "sizeBytes": 56219,
+      "sha256": "116625dc6a192fe7bd202b14ee2a6348b6853bf265a980bc4f93c4ba089351d1"
+    },
+    {
+      "id": "ext.formula-markdown",
+      "name": "公式与复杂版面转LaTeX与Markdown",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "updf-ai",
+      "summary": "支持在页面拖拽框选公式、化学式或复杂表格调用基座AI生成LaTeX代码，同时支持全文或指定页码高精度结构化转换为Markdown并二次精修排版。",
+      "capabilities": [
+        "区域高DPI框选公式与表格转LaTeX一键复制",
+        "全文或选页结构化解析Markdown与公式表格统计",
+        "基座AI公式与排版精修及Markdown导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "ai",
+        "commands"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+",
+        "需要配置本程序基座AI"
+      ],
+      "requiredDeps": [
+        "python-pdf",
+        "base-ai"
+      ],
+      "originNote": "该插件的区域公式识别与复杂版面结构化解析思路综合参考开源项目 opendatalab/MinerU、docling-project/docling 与 breezedeus/Pix2Text 实现。",
+      "originUrl": "https://github.com/opendatalab/MinerU",
+      "entry": "plugins/ext.formula-markdown/index.1a1cfa8ccb56.mjs",
+      "sizeBytes": 59414,
+      "sha256": "1a1cfa8ccb563d4613a1184418f3908088dcada69b0ed91a43fe662d324b22ae"
+    },
+    {
+      "id": "ext.citation-anki",
+      "name": "前向引文追踪与Anki制卡",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "updf-ai",
+      "summary": "自动提取论文前2页DOI与标题查询后续引用本文的前向引文与高关联文献，并调用基座AI将高亮批注或指定页码生成Anki问答卡与填空卡。",
+      "capabilities": [
+        "自动识别DOI与标题追踪前向引文及关联文献",
+        "按批注、当前页、选页或划词生成Anki问答与填空卡",
+        "支持AnkiConnect一键推送与UTF8制表符或CSV导出"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "annotations",
+        "host",
+        "ai"
+      ],
+      "requirements": [
+        "需联网查询 OpenAlex / Semantic Scholar",
+        "需要配置本程序基座AI"
+      ],
+      "requiredDeps": [
+        "base-ai"
+      ],
+      "originNote": "该插件的学术引文关联追踪与文献制卡工作流参考开源项目 allenai/scholarphi 与 shimo4228/pdf2anki 实现。",
+      "originUrl": "https://github.com/allenai/scholarphi",
+      "entry": "plugins/ext.citation-anki/index.2660dc203081.mjs",
+      "sizeBytes": 51476,
+      "sha256": "2660dc2030815410e07c41bf38f3c940711d87ac6fe6a60519b77afd9d56c70b"
+    },
+    {
+      "id": "ext.podcast-briefing",
+      "name": "PDF转双人播客音频简报",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "updf-ai",
+      "summary": "调用基座AI将全书核心或指定页码编排为可编辑的中英文双人对话播客讲稿，支持本地语音合成导出WAV音频及浏览器即时双人朗读试听。",
+      "capabilities": [
+        "全书、当前页与选页生成3至10分钟中英双人讲稿",
+        "可视化对话脚本编辑器与Markdown讲稿导出",
+        "本地WAV音频合成试听保存及浏览器双人朗读回退"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "ai"
+      ],
+      "requirements": [
+        "需要配置本程序基座AI",
+        "离线音频导出需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "base-ai",
+        "python-pdf"
+      ],
+      "originNote": "该插件的双人对话讲稿生成与多声线音频播客简报工作流参考开源项目 souzatharsis/podcastfy 实现。",
+      "originUrl": "https://github.com/souzatharsis/podcastfy",
+      "entry": "plugins/ext.podcast-briefing/index.26ccb5bf2989.mjs",
+      "sizeBytes": 42845,
+      "sha256": "26ccb5bf298996e810558e5ab973c82e25dd0c7a5bd0795daeb08f733f124319"
+    },
+    {
+      "id": "ext.security-audit-repair",
+      "name": "PDF安全体检与损坏修复",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "检测PDF内嵌脚本、自动动作、外链附件与假涂黑漏字并一键定位页码，支持离线修复损坏结构及按纯像素重建安全PDF。",
+      "capabilities": [
+        "检测脚本外链附件与假涂黑漏字并定位页码",
+        "离线修复损坏PDF交叉引用表与对象结构",
+        "按150至300DPI栅格化重建纯像素安全副本"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "originNote": "该插件的安全特征扫描、损坏修复与纯像素安全重建思路参考开源项目 DidierStevens/DidierStevensSuite（pdfid）、Rasmus-Riis/PDFRecon、ericmaddox/pdf-repair 与 freedomofpress/dangerzone 实现。",
+      "originUrl": "https://github.com/freedomofpress/dangerzone",
+      "entry": "plugins/ext.security-audit-repair/index.484c6fc7373d.mjs",
+      "sizeBytes": 38885,
+      "sha256": "484c6fc7373ddce1baf62ac5af21fbcf095f948cc92ac660d04b3db95736d68f"
+    },
+    {
+      "id": "ext.pdfa-compliance",
+      "name": "PDF/A长期归档转换与无障碍校验",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "逐项检验PDF/A长期归档与PDF/UA无障碍规范并给出综合评分，支持一键转换为PDF/A-2b或PDF/A-3b归档版本并自动复检。",
+      "capabilities": [
+        "按PDF/A归档与PDF/UA无障碍分组校验并评分",
+        "一键转换为PDF/A-2b与PDF/A-3b归档文件",
+        "支持写入标题作者语言元数据与转换后复检"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "originNote": "该插件的PDF/A归档转换与PDF/UA无障碍合规校验思路参考开源项目 iRedPaul/pdftopdfa 与 veraPDF/veraPDF-library 实现。",
+      "originUrl": "https://github.com/iRedPaul/pdftopdfa",
+      "entry": "plugins/ext.pdfa-compliance/index.8e4cd9e2673a.mjs",
+      "sizeBytes": 30108,
+      "sha256": "8e4cd9e2673abfe40ff9f3d58befa72a55d708529974df95bbd3e0b42d2225eb"
+    },
+    {
+      "id": "ext.bates-exhibit",
+      "name": "法务Bates连续编号与证据册汇编",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "ilovepdf",
+      "summary": "按自定义顺序汇编多份PDF证据，连续加盖可配置格式的Bates编号，自动生成可点击跳转的证据目录总表、书签与CSV对照表。",
+      "capabilities": [
+        "多份PDF证据排序编目与Bates编号实时预览",
+        "支持5种盖印位置与字号边距颜色自定义",
+        "生成带跳转链接的首页目录总表与CSV对照表"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host"
+      ],
+      "requirements": [
+        "需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "originNote": "该插件的法务Bates连续编号与证据册汇编工作流参考开源项目 wikkiewikkie/Marisol 改编实现。",
+      "originUrl": "https://github.com/wikkiewikkie/Marisol",
+      "entry": "plugins/ext.bates-exhibit/index.fafd46075a61.mjs",
+      "sizeBytes": 29579,
+      "sha256": "fafd46075a61931c48b82a824395b34c9f4a94c6e33a7827782246c53267af31"
+    },
+    {
+      "id": "ext.web-md-form-designer",
+      "name": "网页与Markdown直转PDF及表单模板设计",
+      "version": "1.0.0",
+      "author": "官方扩展",
+      "category": "pdfexpert",
+      "summary": "支持Markdown内容、HTTPS网页与本地文档按多套排版风格直转PDF，并提供页面交互式表单域与二维码拖拽设计器。",
+      "capabilities": [
+        "Markdown、HTTPS网页与本地文档零依赖直转PDF",
+        "在PDF页面直接框选绘制5类表单域与二维码",
+        "表单字段属性可视化编辑并支持Cmd/Ctrl+Z撤销"
+      ],
+      "inject": [
+        "document",
+        "slots",
+        "host",
+        "commands"
+      ],
+      "requirements": [
+        "表单写入需要本机 Python 3.10+"
+      ],
+      "requiredDeps": [
+        "python-pdf"
+      ],
+      "originNote": "该插件的网页与Markdown直转PDF基于Electron Chromium printToPDF实现，可视化表单域与二维码模板设计参考开源项目 pdfme/pdfme 改编实现。",
+      "originUrl": "https://github.com/pdfme/pdfme",
+      "entry": "plugins/ext.web-md-form-designer/index.e6774b2a196a.mjs",
+      "sizeBytes": 46459,
+      "sha256": "e6774b2a196a56eacbe73270179dfdc4f9126304730a77fa45e2da7a15390812"
+    }
+  ]
+}
